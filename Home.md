@@ -1,7 +1,7 @@
 Welcome to the Qingah Wallet wiki!
 ## Platform
 1. Android
-2. IOS(it have not build, because no bundle id
+2. IOS(it had not build, because no bundle id
 ## Support BlockChain
 1. BTC
 2. ETH
