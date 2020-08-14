@@ -15,5 +15,5 @@ Welcome to the Qingah Wallet wiki!
 ## Wallet Plugs
 1. MetaMask
 2. Ironman
-3. OkChainclient
+3. OkChainClient
 4. Scatter...
