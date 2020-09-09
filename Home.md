@@ -1,13 +1,14 @@
 Welcome to the Qingah Wallet wiki!
 ## Platform
 1. Android
-2. IOS(it had not build, because no bundle id
+2. IOS(testflight
 ## Support BlockChain
 1. BTC
 2. ETH
 3. FO
 4. OKChain
-5. EOS,BTM,TRON...
+5. EOS,
+6. BTM,TRON...
 ## Features
 1. Blockchain transfer or contract functions..
 2. Defi
@@ -16,4 +17,4 @@ Welcome to the Qingah Wallet wiki!
 1. MetaMask
 2. Ironman
 3. OkChainClient
-4. Scatter...
+4. Scatter
